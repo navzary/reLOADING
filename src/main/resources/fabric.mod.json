@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "reloading",
+	"version": "${version}",
+	"name": "reLOADING",
+	"description": "Speeds up startup, resource reloads, and loading overall!",
+	"authors": ["navzary"],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/reloading",
+		"curseforge": "https://www.curseforge.com/minecraft/mc-mods/reloading",
+		"sources": "https://github.com/navzary/reLOADING"
+	},
+	"license": "ARR",
+	"icon": "assets/reloading/icon.png",
+	"environment": "client",
+	"mixins": ["reloading.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"mixinextras": ">=0.4.1"
+	}
+}
